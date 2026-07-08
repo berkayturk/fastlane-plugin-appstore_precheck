@@ -1,5 +1,7 @@
 # fastlane-plugin-appstore_precheck
 
+[![Gem Version](https://badge.fury.io/rb/fastlane-plugin-appstore_precheck.svg)](https://rubygems.org/gems/fastlane-plugin-appstore_precheck)
+[![CI](https://github.com/berkayturk/fastlane-plugin-appstore_precheck/actions/workflows/ci.yml/badge.svg)](https://github.com/berkayturk/fastlane-plugin-appstore_precheck/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
 Run [`appstore-precheck`](https://github.com/berkayturk/appstore-precheck) — a read-only iOS
